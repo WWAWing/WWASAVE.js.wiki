@@ -14,3 +14,4 @@
 * PlayerX
 * PlayerY
 * long_password
+* comment (ユーザが任意に入力できるコメント)
