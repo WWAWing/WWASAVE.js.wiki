@@ -2,6 +2,8 @@
 ## user
 * id (PRIMARY KEY, UNIQUE)
 * password (sha512で暗号化)
+* login_count (ログイン回数)
+* last_login (最終ログイン時刻)
 
 ## savedata
 * id (PRIMARY KEY, UNIQUE)
