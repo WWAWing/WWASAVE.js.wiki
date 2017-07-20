@@ -1,20 +1,20 @@
 # DB設計
 ## user
-* id (PRIMARY KEY, UNIQUE)
-* password (sha512で暗号化)
-* login_count (ログイン回数)
-* last_login (最終ログイン時刻)
-* token (ワンタイムトークン)
+* id (PRIMARY KEY, UNIQUE) : int
+* password (sha512で暗号化) : varchar(128)
+* login_count (ログイン回数) : int
+* last_login (最終ログイン時刻) : datatime
+* token (ワンタイムトークン) : varchar(512)
 
 ## savedata
-* id (PRIMARY KEY, UNIQUE)
-* user_id
-* hp
-* at
-* df
-* money
-* item
-* PlayerX
-* PlayerY
-* long_password
-* comment (ユーザが任意に入力できるコメント)
+* id (PRIMARY KEY, UNIQUE) : int
+* user_id : int
+* hp : int 
+* at : int
+* df : int
+* money : int
+* item : ?
+* PlayerX : int
+* PlayerY : int
+* long_password : ?
+* comment (ユーザが任意に入力できるコメント) : string
