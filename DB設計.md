@@ -1,7 +1,7 @@
 # DB設計
 ## user
-* id (PRIMARY KEY, UNIQUE) : int
-* password (sha512で暗号化) : varchar(128)
+* id (PRIMARY KEY, UNIQUE) : varchar(128)
+* password (sha512で暗号化) :  varchar(128)
 * login_count (ログイン回数) : int
 * last_login (最終ログイン時刻) : datatime
 * token (ワンタイムトークン) : varchar(512)
