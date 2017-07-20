@@ -9,4 +9,33 @@
 
 ## /user_reg/
 * ユーザの新規登録
+* POST
+* Request-Body
+```
+{id:string, password:string}
+```
+passwordはsha512で暗号化してDBに保存する。  
+IDが重複してたら400を返す。  
 
+## /login/
+* ユーザログイン
+* POST
+* Request-Body
+```
+{id:string, password:string}
+```
+ログイン成功したらワンタイムトークンを生成してDBに保温
+ワンタイムトークンをユーザに返す。
+* Response-Body
+```
+{id:string, token:string}
+```
+
+## /save_get/
+* GET
+
+## /seve_reg/
+* POST
+
+## /seve_del/
+* DELETE
