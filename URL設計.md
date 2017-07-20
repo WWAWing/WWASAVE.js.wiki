@@ -32,10 +32,13 @@ IDが重複してたら400を返す。
 ```
 
 ## /save_get/
+* セーブデータの取得(GET)
 * GET
 
 ## /seve_reg/
+* セーブデータの登録(POST)
 * POST
 
 ## /seve_del/
+* セーブデータの削除(DELETE)
 * DELETE
