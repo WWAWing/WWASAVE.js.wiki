@@ -8,13 +8,17 @@
 
 ## savedata
 * id (PRIMARY KEY, UNIQUE) : int
-* user_id : int
+* user_id (foreign key) : int
 * hp : int 
 * at : int
 * df : int
 * money : int
-* item : ?
-* PlayerX : int
-* PlayerY : int
+* player_x : int
+* player_y : int
 * long_password : ?
 * comment (ユーザが任意に入力できるコメント) : string
+
+## itembox
+* id(PRIMARY KEY, UNIQUE) : int
+* savedata_id (foreign key) : int
+* item_id : int
