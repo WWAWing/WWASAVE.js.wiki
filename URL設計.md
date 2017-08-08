@@ -3,7 +3,8 @@
 ## 欲しい機能
 * ユーザの新規登録(POST)
 * ログイン(POST)
-* セーブデータの登録(POST)
+* ログアウト(POST)
+* セーブデータの登録SAVE(POST)
 * セーブデータの取得(GET)
 * セーブデータの削除(DELETE)
 
@@ -31,6 +32,19 @@ IDが重複してたら400を返す。
 {id:string, token:string}
 ```
 
+## /logout/
+* ユーザログアウト
+* POST
+* ワンタイムトークンの更新
+* Request-body
+```
+{id:stintg, token:string}
+```
+* Response-body
+```
+{id:int, message:string}
+```
+
 ## /save_get/
 * セーブデータの取得(GET)
 * GET
@@ -41,4 +55,8 @@ IDが重複してたら400を返す。
 
 ## /seve_del/
 * セーブデータの削除(DELETE)
+* DELETE
+
+## /user_del/
+* ユーザデータの削除(DELETE)
 * DELETE
