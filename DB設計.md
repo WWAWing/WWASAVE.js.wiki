@@ -16,6 +16,7 @@
 * player_x : int
 * player_y : int
 * long_password : text
+* save_time (最終セーブ時刻) : datatime
 * comment (ユーザが任意に入力できるコメント) : string
 
 ## itembox
