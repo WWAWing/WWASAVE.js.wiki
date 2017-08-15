@@ -15,7 +15,7 @@
 * money : int
 * player_x : int
 * player_y : int
-* long_password : ?
+* long_password : text
 * comment (ユーザが任意に入力できるコメント) : string
 
 ## itembox
