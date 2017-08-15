@@ -44,6 +44,9 @@ IDが重複してたら400を返す。
 ```
 {id:int, message:string}
 ```
+## /save_list_get/
+* 該当ユーザのセーブリストの取得(GET)
+* GET
 
 ## /save_get/
 * セーブデータの取得(GET)
