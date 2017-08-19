@@ -8,7 +8,8 @@
 
 ## savedata
 * id (PRIMARY KEY, UNIQUE) : int
-* user_id (foreign key) : int
+* user_id (foreign key) : varchar(128)
+* wwa_id : varchar(128)
 * hp : int 
 * at : int
 * df : int
